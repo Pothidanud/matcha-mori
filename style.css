@@ -1,0 +1,156 @@
+.login-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+  gap: 40px;
+  font-family: "Mitr", sans-serif;
+}
+
+/* LEFT FORM */
+.login-form {
+  flex: 1;
+}
+
+.account-text {
+  color: #777;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.account-text a {
+  color: #DE6C88;
+  text-decoration: none;
+}
+
+/* TEXT */
+.login-form h1 {
+  font-size: 40px;
+  color: #375F38;
+  margin-bottom: 10px;
+}
+
+.sub-text {
+  color: #B5BA9C;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+/* INPUTS */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 15px;
+  color: #375F38;
+}
+
+.input-group input {
+  width: 90%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #375F38;
+  border-radius: 10px;
+  margin-top: 5px;
+  outline: none;
+}
+
+/* BUTTON */
+.login-btn {
+  width: 90%;
+  padding: 14px;
+  background: #375F38;
+  color: white;
+  border-radius: 10px;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.line-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 0;
+  width: 100%;
+}
+
+.line-text span {
+  padding: 0 20px;
+  color: #DE6C88;
+  background: white;
+  white-space: nowrap;
+}
+
+.line-text::before,
+.line-text::after {
+  content: "";
+  flex: 1;             /* กระจายพื้นที่เส้นซ้าย–ขวาให้พอดี */
+  height: 1px;
+  background: #DE6C88;
+  margin: 0 20px;      /* ระยะห่างระหว่างเส้นกับข้อความ */
+}
+
+/* SOCIAL ICONS */
+.social-box {
+  display: flex;
+  justify-content: center;   /* ให้ไอคอนเรียงตรงกลาง */
+  gap: 30px;
+  margin-top: 20px;
+}
+
+
+.social-box img {
+  width: 70px;
+  height: 70px;
+  padding: 10px;
+  border: 2px solid #375F38;
+  border-radius: 12px;
+}
+
+/* RIGHT IMAGE */
+.login-image img {
+  width: 500px;
+  border-radius: 20px;
+}
+
+
+/* ---------------------------------- */
+/* 📱 MOBILE & TABLET RESPONSIVE LAYOUT */
+/* ---------------------------------- */
+
+/* ซ่อนรูปใน Mobile และ iPad */
+@media (max-width: 1024px) {
+  .login-image {
+    display: none;
+  }
+
+  .container-login {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+  }
+
+  .login-form {
+    width: 100%;
+    max-width: 400px; /* ให้ฟอร์มไม่กว้างเกิน */
+    margin: 0 auto;
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .login-form {
+    max-width: 480px;
+  }
+
+  .social-box img {
+    width: 65px;
+    height: 65px;
+  }
+}
+
